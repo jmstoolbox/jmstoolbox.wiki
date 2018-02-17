@@ -1,5 +1,3 @@
-# Welcome to the JMSToolBox WiKi !
-
 **JMSToolBox current version : 4.7.2 (2018-02-01)**
 
 #### Using JMSToolBox    
