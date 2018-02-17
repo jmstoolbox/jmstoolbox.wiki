@@ -12,12 +12,6 @@
 - [[Scripts|1.7 Scripts]]
 - [[Using REST Services|1.8 REST Services]]
 
-#### Features per major release:
-- v4.x : Added "Visualizers"
-- v3.x : Added "Topic Browsing"
-- v2.x : Added REST features + Mac OS X executables
-- v1.x : Initial version, Queue browsing
-
 #### Setup per Q Provider
 
 - [[Setup for IBM MQ (MQ Series)| 2.1 Setup for IBM MQ]]
@@ -32,6 +26,12 @@
 - [[Setup for Software AG Universal Messaging|2.10 Setup for Universal Messaging]]
 - [[Setup for SonicMQ|2.11 Setup for SonicMQ]]
 - [[Setup for TIBCO ems|2.12 Setup for TIBCO ems]]
+
+#### Features per major release:
+- v4.x : Added "Visualizers"
+- v3.x : Added "Topic Browsing"
+- v2.x : Added REST features + Mac OS X executables
+- v1.x : Initial version, Queue browsing
 
 #### Version history
 - [[Release Notes|3.0 Release Notes]]
