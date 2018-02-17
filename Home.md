@@ -3,14 +3,14 @@
 **JMSToolBox current version : 4.7.2 (2018-02-01)**
 
 #### Using JMSToolBox    
-- [Quick Start](QuickStart)
-- [Dealing with messages](DealingWithMessages)
-- [Topic "browsing"](TopicBrowsing)
-- [Templates and Variables](TemplatesVariables)
-- [Visualizers](Visualizers)
-- [Columns Sets](ColumnsSets)
-- [Scripts](Scripts)
-- [Using REST Services](REST)
+- [[Quick Start|Quick Start]]
+- [[Dealing with messages|Dealing with Messages]]
+- [[Topic "browsing"|Topic Browsing]]
+- [[Templates and Variables|Templates and Variables]]
+- [[Visualizers|Visualizers]]
+- [[Columns Sets|Columns Sets]]
+- [[Scripts|Scripts]]
+- [[Using REST Services|REST Services]]
 
 #### Features per major release:
 - v4.x : Added "Visualizers"
@@ -20,24 +20,24 @@
 
 #### Setup per Q Provider
 
-- [Setup for IBM MQ (MQ Series)](Setup_IBM_MQ) 
-- [Setup for IBM WebSphere SIB](Setup_IBM_WebSphere_SIB)
-- [Setup for IBM WebSphere JMS](Setup_IBM_WebSphere_JMS)
-- [Setup for IBM Liberty Profile](Setup_IBM_Liberty_Profile)
-- [Setup for Apache ActiveMQ (TomEE, Geronimo)](Setup_ActiveMQ)
-- [Setup for Apache ActiveMQ Artemis (Wildfly v10.x+, JBoss EAP v7.x+)](Setup_Artemis)
-- [Setup for JBoss HornetQ (WildFly v8.x, v9.x, JBoss AS v6.x)](Setup_HornetQ)
-- [Setup for OpenMQ (GlassFish)](Setup_OpenMQ)
-- [Setup for Oracle WebLogic Server](Setup_WLS)
-- [Setup for Software AG Universal Messaging](Setup_UM)
-- [Setup for SonicMQ](Setup_SonicMQ)
-- [Setup for TIBCO ems](Setup_TIBCO_ems)
+- [[Setup for IBM MQ (MQ Series)| Setup for IBM MQ]
+- [[Setup for IBM Liberty Profile|Setup for IBM LibertyProfile]]
+- [[Setup for IBM WebSphere SIB|Setup for IBM WebSphere SIB]]
+- [[Setup for IBM WebSphere JMS|Setup for IBM WebSphere JMS]]
+- [[Setup for Apache ActiveMQ (TomEE, Geronimo)|Setup for Apache ActiveMQ]]
+- [[Setup for Apache ActiveMQ Artemis (Wildfly v10.x+, JBoss EAP v7.x+)|Setup for Apache Artemis]]
+- [[Setup for JBoss HornetQ (WildFly v8.x, v9.x, JBoss AS v6.x)|Setup for JBOss HornetQ]]
+- [[Setup for OpenMQ (GlassFish)|Setup for OpenMQ]]
+- [[Setup for Oracle WebLogic Server|Setup for Oracle WebLogic Server]]
+- [[Setup for Software AG Universal Messaging|Setup for Universal Messaging]]
+- [[Setup for SonicMQ|Setup for SonicMQ]]
+- [[Setup for TIBCO ems|Setup for TIBCO ems]]
 
 #### Version history
-- [Release Notes](changelog)
+- [[Release Notes|Release Notes]]
 
 #### Tips & Tricks
-- [Running JMSToolBox with another JRE](JMSToolBox_another_JRE)
+- [[Running JMSToolBox with another JRE|JMSToolBox with another JRE]]
 
 ### Currently supported Q Managers
 
