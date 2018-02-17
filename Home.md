@@ -20,7 +20,7 @@
 
 #### Setup per Q Provider
 
-- [[Setup for IBM MQ (MQ Series)| 2.1 Setup for IBM MQ]
+- [[Setup for IBM MQ (MQ Series)| 2.1 Setup for IBM MQ]]
 - [[Setup for IBM Liberty Profile|2.2 Setup for IBM LibertyProfile]]
 - [[Setup for IBM WebSphere SIB|2.3 Setup for IBM WebSphere SIB]]
 - [[Setup for IBM WebSphere JMS|2.4 Setup for IBM WebSphere JMS]]
