@@ -1,6 +1,6 @@
 ## Welcome to the JMSToolBox WiKi !
 
-**JMSToolBox current version : 4.7.2 (2018-02-01)**
+**JMSToolBox current version : 4.8.0 (2018-02-20)**
 
 #### Using JMSToolBox    
 - [[Quick Start|1.1 Quick Start]]
