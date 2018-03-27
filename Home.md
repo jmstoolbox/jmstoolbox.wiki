@@ -37,7 +37,7 @@
 - [Release notes](https://github.com/jmstoolbox/jmstoolbox/blob/dev/org.titou10.jtb.build/changelog.txt)
 
 #### Tips & Tricks
-- [[Running JMSToolBox with another JRE|4.0 JMSToolBox with another JRE]]
+- [[Running JMSToolBox with another JRE|3.0 JMSToolBox with another JRE]]
 
 ### Currently supported Q Managers
 
