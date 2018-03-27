@@ -34,7 +34,7 @@
 - v1.x : Initial version, Queue browsing
 
 #### Version history
-- [[Release Notes|3.0 Release Notes]]
+- [Release notes](https://github.com/jmstoolbox/jmstoolbox/blob/dev/org.titou10.jtb.build/changelog.txt)
 
 #### Tips & Tricks
 - [[Running JMSToolBox with another JRE|4.0 JMSToolBox with another JRE]]
