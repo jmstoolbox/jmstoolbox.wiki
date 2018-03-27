@@ -1,6 +1,6 @@
 ## Welcome to the JMSToolBox WiKi !
 
-**JMSToolBox current version :** [![GitHub release](https://img.shields.io/github/release/qubyte/rubidium.svg](https://github.com/jmstoolbox/jmstoolbox/releases/latest)
+**JMSToolBox current version :** [![GitHub release](https://img.shields.io/github/release/jmstoolbox/jmstoolbox.svg)](https://github.com/jmstoolbox/jmstoolbox/releases/latest)
 
 #### Using JMSToolBox    
 - [[Quick Start|1.1 Quick Start]]
