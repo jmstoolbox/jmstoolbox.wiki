@@ -28,6 +28,7 @@
 - [[Setup for TIBCO ems|2.12 Setup for TIBCO ems]]
 
 #### Features per major release:
+- v5.x : Moved to Java 11, removed support for 32 bits  OS 
 - v4.x : Added "Visualizers"
 - v3.x : Added "Topic Browsing"
 - v2.x : Added REST features + Mac OS X executables
