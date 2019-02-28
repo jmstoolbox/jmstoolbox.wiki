@@ -28,7 +28,7 @@
 - [[Setup for TIBCO ems|2.12 Setup for TIBCO ems]]
 
 #### Features per major release:
-- v5.x : Moved to Java 11, removed support for 32 bits  OS 
+- v5.x : Moved to Java 11, removed support for 32 bits OS, removed support for GTK2 on linux
 - v4.x : Added "Visualizers"
 - v3.x : Added "Topic Browsing"
 - v2.x : Added REST features + Mac OS X executables
@@ -47,7 +47,7 @@ Name | Tested version| Remarks
 IBM MQ  | 9.0, 8.0, 7.x. 6.x  | Use "com.ibm.mq.allclient.jar" from "MQ supportpac" v8.0.0.2 (MQC8) or later. Previous versions have a bug that prevents secure remote connections to MQ
 IBM WebSphere SIB | 9.0, 8.5.5     | Connects via JMX to the embedded SIB
 IBM WebSphere JMS | 9.0, 8.5.5     | Connects via JNDI to a defined "JMS Connection Factory"
-IBM WebSphere Liberty Profile | 17.x, 16.x , 8.5.5| Needs jars from the full profile for connection
+IBM WebSphere Liberty Profile | 18.x, 17.x, 16.x , 8.5.5| Needs jars from the full profile for connection
 Apache Active MQ  | 5.x+      | Required jars are bundled with JMSToolbox
 Apache Active MQ  Artemis| 2.x, 1.2.0+      | Required jars are bundled with JMSToolbox
 JBoss HornetQ     | 2.3.x+     | Required jars are bundled with JMSToolbox
