@@ -23,7 +23,7 @@
 - [[Setup for JBoss HornetQ (WildFly v8.x, v9.x, JBoss AS v6.x)|2.7 Setup for JBOss HornetQ]]
 - [[Setup for OpenMQ (GlassFish)|2.8 Setup for OpenMQ]]
 - [[Setup for Oracle WebLogic Server|2.9 Setup for Oracle WebLogic Server]]
-- [[Setup for Solace PubSub+ |2.13 Setup for Solace PubSUb]]
+- [[Setup for Solace PubSub+ |2.13 Setup for Solace PubSub]]
 - [[Setup for Software AG Universal Messaging|2.10 Setup for Universal Messaging]]
 - [[Setup for SonicMQ|2.11 Setup for SonicMQ]]
 - [[Setup for TIBCO ems|2.12 Setup for TIBCO ems]]
