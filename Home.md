@@ -27,6 +27,7 @@
 - [[Setup for Software AG Universal Messaging|2.10 Setup for Universal Messaging]]
 - [[Setup for SonicMQ|2.11 Setup for SonicMQ]]
 - [[Setup for TIBCO ems|2.12 Setup for TIBCO ems]]
+- [[Setup for Azure SB|2.14 Setup for Azure SB]]
 
 #### Features per major release:
 - v5.x : Moved to Java 11, removed support for 32 bits OS, removed support for GTK2 on linux
@@ -51,6 +52,7 @@ IBM WebSphere JMS | 9.0, 8.5.5     | Connects via JNDI to a defined "JMS Connect
 IBM WebSphere Liberty Profile | 16.x+ , 8.5.5| Needs jars from the full profile for connection
 Apache Active MQ  | 5.x+      | Required jars are bundled with JMSToolbox
 Apache Active MQ  Artemis| 2.x, 1.2.0+      | Required jars are bundled with JMSToolbox
+Azure SB|       | Required jars are bundled with JMSToolbox
 JBoss HornetQ     | 2.3.x+     | Required jars are bundled with JMSToolbox
 Open Liberty | 18.x+| Needs jars from the websphere full profile for connection
 OpenMQ     | 5.1       | Required jars are bundled with JMSToolbox
