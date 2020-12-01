@@ -21,13 +21,13 @@
 - [[Setup for Apache ActiveMQ (TomEE, Geronimo)|2.5 Setup for Apache ActiveMQ]]
 - [[Setup for Apache ActiveMQ Artemis (Wildfly v10.x+, JBoss EAP v7.x+)|2.6 Setup for Apache Artemis]]
 - [[Setup for JBoss HornetQ (WildFly v8.x, v9.x, JBoss AS v6.x)|2.7 Setup for JBOss HornetQ]]
+- [[Setup for Microsoft Azure SB|2.14 Setup for Azure SB]]
 - [[Setup for OpenMQ (GlassFish)|2.8 Setup for OpenMQ]]
 - [[Setup for Oracle WebLogic Server|2.9 Setup for Oracle WebLogic Server]]
 - [[Setup for Solace PubSub+ |2.13 Setup for Solace PubSub]]
 - [[Setup for Software AG Universal Messaging|2.10 Setup for Universal Messaging]]
 - [[Setup for SonicMQ|2.11 Setup for SonicMQ]]
 - [[Setup for TIBCO ems|2.12 Setup for TIBCO ems]]
-- [[Setup for Azure SB|2.14 Setup for Azure SB]]
 
 #### Features per major release:
 - v5.x : Moved to Java 11, removed support for 32 bits OS, removed support for GTK2 on linux
