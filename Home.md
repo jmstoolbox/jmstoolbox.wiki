@@ -52,7 +52,7 @@ IBM WebSphere JMS | 9.0, 8.5.5     | Connects via JNDI to a defined "JMS Connect
 IBM WebSphere Liberty Profile | 16.x+ , 8.5.5| Needs jars from the full profile for connection
 Apache Active MQ  | 5.x+      | Required jars are bundled with JMSToolbox
 Apache Active MQ  Artemis| 2.x, 1.2.0+      | Required jars are bundled with JMSToolbox
-Azure SB|       | Required jars are bundled with JMSToolbox
+Azure SB| Premium tier with JMS 2.0      | Required jars are bundled with JMSToolbox
 JBoss HornetQ     | 2.3.x+     | Required jars are bundled with JMSToolbox
 Open Liberty | 18.x+| Needs jars from the websphere full profile for connection
 OpenMQ     | 5.1       | Required jars are bundled with JMSToolbox
