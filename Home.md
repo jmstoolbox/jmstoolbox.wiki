@@ -23,6 +23,7 @@
 - [[Setup for JBoss HornetQ (WildFly v8.x, v9.x, JBoss AS v6.x)|2.7 Setup for JBOss HornetQ]]
 - [[Setup for Microsoft Azure SB|2.14 Setup for Azure SB]]
 - [[Setup for OpenMQ (GlassFish)|2.8 Setup for OpenMQ]]
+- [[Setup for Oracle AQ|2.15 Setup for Oracle AQ]]
 - [[Setup for Oracle WebLogic Server|2.9 Setup for Oracle WebLogic Server]]
 - [[Setup for Solace PubSub+ |2.13 Setup for Solace PubSub]]
 - [[Setup for Software AG Universal Messaging|2.10 Setup for Universal Messaging]]
